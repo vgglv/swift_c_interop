@@ -1,0 +1,4 @@
+module add_lib {
+	header "add.h"
+	export *
+}
